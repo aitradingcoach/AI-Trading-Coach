@@ -1,34 +1,27 @@
 # 🚀 AI Trading Coach
 
-## Helping Intraday Traders Learn, Analyse and Improve with AI
+## AI Trading Coach for Intraday Traders
 
-### Status
+Helping intraday traders learn, analyse, and improve through AI.
 
-🚧 Building in Public
+## 🎯 Vision
+
+To build the world's most trusted AI company that helps intraday traders become disciplined, independent, and consistently improving decision-makers.
+
+## 🚧 Status
+
+Building in Public
 
 Day 1
 
----
+## 📅 Current Progress
 
-## Vision
+- ✅ Company Vision
+- ✅ GitHub Repository
+- ⬜ Product Foundation
+- ⬜ MVP
+- ⬜ First Users
 
-To build the world's most trusted AI company that helps intraday traders become disciplined and independent decision-makers through AI-powered education, market intelligence, and personalised coaching.
-
----
-
-## Current Progress
-
-- [x] Vision Created
-- [x] Company Structure Created
-- [ ] Backend Started
-- [ ] Frontend Started
-- [ ] MVP Started
-
----
-
-## Founder
+## 👩‍💻 Founder
 
 Harika Siripurapu
-
-Building in Public 🚀
-
